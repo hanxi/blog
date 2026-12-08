@@ -1,0 +1,49 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <link rel="Stylesheet" type="text/css" href="/css/style.css">
+        <link rel="Stylesheet" type="text/css" href="/css/tango.css">
+        <link rel="Stylesheet" type="text/css" href="/css/github-markdown.css">
+        <title>涵曦 ~ 博客</title>
+        <script src="/config.js"></script>
+        <script src="/util.js"></script>
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-139883805-2"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'UA-139883805-2');
+        </script>
+    </head>
+
+    <body>
+        <div id="header">
+            <div id="post-nav">
+                <a href="/">首页</a>
+                <a href="/about.html">关于</a>
+                <a href="/sitemap.html">所有文章</a>
+            </div>
+        </div>
+        <div id="container">
+            <div id="title">AI 时代的文盲</div>
+            <div id="content" class="markdown-body">
+                <p>标题可能取的不太合理，现在 AI 只要授权就能做到自动帮你操作某些东西，比如帮你操控电脑，操控手机，操控服务器，操控家里的设备。但是还是有很人停留在 AI 只能对话问答，比如在 NAS 上的部署某个应用出问题了，只会复制日志或者截图去问 AI ，然后根据 AI 的提示去手动操作。其实可以不用这么麻烦，只要给 NAS 配置好 ssh 密钥登录权限，AI 就能通过 ssh 去 NAS 上执行命令查日志排查问题，并能直接修复问题的，前提的帮 AI 把路打通，给 AI 授权。就算不会配置 ssh 密钥登录，只要给 AI 操作你浏览器的权限，AI 都是能解决问题的，操控浏览器除了点击电脑屏幕，还有浏览器 CDP/MCP 接口可以用。</p>
+<p>也许是 AI 这几年发展太快了，有些人还没跟上，我倒是希望像九年义务教育教育一样，普及率再高一点。</p>
+<p>有感于小白用户不会部署 Songloft ，顺便写了个一句话部署的提示词：</p>
+<pre class="notranslate"><code class="notranslate">请按 Songloft 官方安装指南 https://songloft.hanxi.cc/ai-install 一步步帮我安装 Songloft，先问我装在哪台设备，经我授权后能代办就代办、需要我操作就告诉我点哪里，装好后再问我要不要装插件或下载客户端。
+</code></pre>
+            </div>
+            <div id="comment">
+                <a href="https://github.com/hanxi/blog/issues/107#new_comment_field"> 点击进入评论 ... </a>
+            </div>
+        </div>
+        <div id="footer"></div>
+    </body>
+    <script type="text/javascript">
+        setFooter();
+    </script>
+ 
+</html>
